@@ -1,0 +1,82 @@
+{
+  "test1": {
+    "createdAt": 1776264564758,
+    "messages": [
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264570315
+      },
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264576565
+      },
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264577860
+      },
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264579225
+      },
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264580650
+      },
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264582272
+      },
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264584471
+      },
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264587491
+      },
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264588363
+      }
+    ],
+    "passwordHash": null,
+    "inviteToken": "d94fc241bf06137c12268242de0f3cf14f3a"
+  },
+  "test1-locked": {
+    "createdAt": 1776264627705,
+    "messages": [
+      {
+        "type": "chat",
+        "name": "deez",
+        "text": "p",
+        "timestamp": 1776264633195
+      },
+      {
+        "type": "chat",
+        "name": "p1",
+        "text": "p",
+        "timestamp": 1776264656755
+      }
+    ],
+    "passwordHash": "222e685249892d7fcf8f6ca8a399c449:9dc52761eae7df7ff230f9cd6f1cba3eaf6ec19ff10db80f61cdc2635d25a3d59563bfe7352fe0b4e27f61dbfb014439b1052a200fad44bb672560bce5fcef03",
+    "inviteToken": "7906ad0b5885e1c42251f6b22530f860dd73"
+  }
+}

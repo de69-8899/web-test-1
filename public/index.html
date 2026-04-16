@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAN Chat Room</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>LAN / Internet Chat</h1>
+        <p>Phone-hosted, room-based chat</p>
+      </div>
+
+      <div class="panel">
+        <label>Nickname</label>
+        <input id="nicknameInput" type="text" placeholder="Your nickname" maxlength="24" />
+
+        <label>Room name</label>
+        <input id="roomInput" type="text" placeholder="example: class-a" maxlength="40" />
+
+        <label>Room password (optional)</label>
+        <input id="passwordInput" type="password" placeholder="Needed only for locked rooms / creating locked room" maxlength="100" />
+
+        <div class="join-actions">
+          <button id="joinBtn">Join Room</button>
+          <button id="copyInviteBtn" class="ghost-btn" type="button">Copy Invite</button>
+        </div>
+
+        <p id="joinHint" class="small">
+          Leave password empty to create a public room. If the room already exists and is locked, you need the correct password or invite link.
+        </p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Active Rooms</h2>
+          <button id="refreshRoomsBtn" class="ghost-btn" type="button">Refresh</button>
+        </div>
+        <div id="roomList" class="room-list"></div>
+      </div>
+
+      <div class="panel">
+        <h2>Users</h2>
+        <div id="userList" class="user-list"></div>
+      </div>
+    </aside>
+
+    <main class="chat-page">
+      <header class="chat-header">
+        <div>
+          <h2 id="currentRoomTitle">Not connected</h2>
+          <p id="statusText">Join a room to start chatting</p>
+        </div>
+        <div class="header-badges">
+          <span id="roomLockBadge" class="badge">Public</span>
+        </div>
+      </header>
+
+      <div id="activityBar" class="activity-bar">No recent activity</div>
+
+      <section id="messages" class="messages"></section>
+
+      <div class="typing-wrap">
+        <span id="typingText"></span>
+      </div>
+
+      <form id="messageForm" class="message-form">
+        <input id="messageInput" type="text" placeholder="Type a message..." maxlength="1000" autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
